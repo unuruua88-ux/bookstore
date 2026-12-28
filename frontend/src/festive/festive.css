@@ -1,0 +1,55 @@
+/* Цас: дэвсгэрийн дээр, агуулгын ард унана */
+.snow { position: fixed; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
+.snow i {
+  position: absolute;
+  top: calc(-10px - var(--size));
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: #fff;
+  animation: snowfall linear infinite;
+}
+.snow .crystal { border-radius: 0; background: url('./crystal.svg') center / contain no-repeat; }
+.hero .wrap, .page { position: relative; z-index: 2; }
+
+/* Цас бичигтэй давхцахад үсэг тод харагдана */
+.hero h1, .hero p, .stats { text-shadow: 0 0 3px var(--deep), 0 0 3px var(--deep), 0 0 5px var(--deep), 0 0 5px var(--deep); }
+
+/* Толгой хэсгийн доод ирмэг дэх цасан хунгар */
+.hero { position: relative; overflow: hidden; padding-bottom: 74px; }
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 46px;
+  background: url('./drift.svg') center / 100% 100% no-repeat;
+}
+
+/* Өвлийн өвгөн баруун тийш явна */
+.santa { position: absolute; top: 18px; left: 0; width: 340px; animation: ride 24s linear infinite; }
+.santa svg { display: block; width: 100%; overflow: visible; animation: bob 1.6s ease-in-out infinite alternate; }
+.leg { transform-box: fill-box; transform-origin: 50% 0; animation: gallop 0.5s ease-in-out infinite alternate; }
+.leg.front { animation-delay: -0.5s; }
+
+/* Гарчгийн дээрх саа */
+.garland { position: relative; height: 40px; margin-bottom: 8px; background: url('./tinsel.svg') 0 0 / 160px 40px; background-repeat: round no-repeat; }
+.garland::before, .garland::after { content: ''; position: absolute; inset: 0; background: url('./bulbs-a.svg') 0 0 / 160px 40px; background-repeat: round no-repeat; animation: twinkle 1.4s ease-in-out infinite alternate; }
+.garland::after { background-image: url('./bulbs-b.svg'); animation-delay: -1.4s; }
+
+@keyframes snowfall { to { transform: translate(var(--drift), calc(100vh + 20px + var(--size) * 2)) rotate(var(--turn, 0deg)); } }
+@keyframes ride { from { transform: translateX(-360px); } to { transform: translateX(100vw); } }
+@keyframes bob { from { transform: translateY(-4px) rotate(-1deg); } to { transform: translateY(5px) rotate(1deg); } }
+@keyframes gallop { from { transform: rotate(-20deg); } to { transform: rotate(20deg); } }
+@keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
+
+@media (max-width: 760px) {
+  .hero { padding-bottom: 128px; }
+  .santa { top: auto; bottom: 36px; width: 220px; animation-duration: 14s; }
+}
+
+/* Windows дээр хөдөлгөөнийг унтраасан хүнд чимэглэл хөдөлгөөнгүй харагдана */
+@media (prefers-reduced-motion: reduce) {
+  .snow i { animation-play-state: paused; }
+  .santa { left: 48%; animation: none; }
+  .santa svg, .leg, .garland::before, .garland::after { animation: none; }
+}

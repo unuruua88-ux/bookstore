@@ -1,0 +1,18 @@
+[
+  {"id":1,"title":"Өвгөн тэнгис хоёр","author":"Эрнест Хемингуэй","year":1952,"category":"Гадаад уран зохиол","price":22000,"stock":6,"cover":"/covers/1.jpg"},
+  {"id":2,"title":"Гэмт хэрэг ба шийтгэл","author":"Фёдор Достоевский","year":1866,"category":"Гадаад уран зохиол","price":45000,"stock":4,"cover":"/covers/2.jpg"},
+  {"id":3,"title":"1984","author":"Жорж Оруэлл","year":1949,"category":"Гадаад уран зохиол","price":32000,"stock":9,"cover":"/covers/3.jpg"},
+  {"id":4,"title":"Алхимич","author":"Пауло Коэльо","year":1988,"category":"Гадаад уран зохиол","price":28000,"stock":15,"cover":"/covers/4.jpg"},
+  {"id":5,"title":"Гарри Поттер ба шидтэний чулуу","author":"Ж.К.Роулинг","year":1997,"category":"Хүүхдийн","price":42000,"stock":12,"cover":"/covers/5.jpg"},
+  {"id":6,"title":"Бяцхан хунтайж","author":"Антуан де Сент-Экзюпери","year":1943,"category":"Хүүхдийн","price":25000,"stock":2,"cover":"/covers/6.jpg"},
+  {"id":7,"title":"Монголын нууц товчоо","author":"Зохиогч тодорхойгүй","year":1240,"category":"Түүх","price":58000,"stock":0,"cover":"/covers/7.jpg"},
+  {"id":8,"title":"Тунгалаг Тамир","author":"Ч.Лодойдамба","year":1962,"category":"Монгол уран зохиол","price":35000,"stock":8,"cover":"/covers/8.jpg"},
+  {"id":9,"title":"Сапиенс","author":"Юваль Ной Харари","year":2011,"category":"Түүх","price":55000,"stock":7,"cover":"/covers/9.jpg"},
+  {"id":10,"title":"Хоббит","author":"Ж.Р.Р.Толкин","year":1937,"category":"Хүүхдийн","price":39000,"stock":10,"cover":"/covers/10.jpg"},
+  {"id":11,"title":"Агуу Гэтсби","author":"Ф.Скотт Фицжеральд","year":1925,"category":"Гадаад уран зохиол","price":27000,"stock":3,"cover":"/covers/11.jpg"},
+  {"id":12,"title":"Робинзон Крузо","author":"Даниел Дефо","year":1719,"category":"Гадаад уран зохиол","price":24000,"stock":5,"cover":"/covers/12.jpg"},
+  {"id":13,"title":"Шерлок Холмсын адал явдал","author":"Артур Конан Дойл","year":1892,"category":"Гадаад уран зохиол","price":36000,"stock":11,"cover":"/covers/13.jpg"},
+  {"id":14,"title":"Хөх судар","author":"В.Инжаннаш","year":1871,"category":"Монгол уран зохиол","price":48000,"stock":0,"cover":"/covers/14.jpg"},
+  {"id":15,"title":"Учиртай гурван толгой","author":"Д.Нацагдорж","year":1934,"category":"Монгол уран зохиол","price":18000,"stock":14,"cover":"/covers/15.jpg"},
+  {"id":16,"title":"Үүрийн туяа","author":"Б.Ринчен","year":1951,"category":"Монгол уран зохиол","price":40000,"stock":6,"cover":"/covers/16.jpg"}
+]

@@ -24,5 +24,15 @@
   {"id":23,"title":"Рашёмон","author":"Акүтагава Рюүносүкэ","year":1915,"category":"Япон уран зохиол","price":21000,"stock":7,"cover":"/covers/23.jpg"},
   {"id":24,"title":"Би бол муур","author":"Нацүмэ Сосэки","year":1905,"category":"Япон уран зохиол","price":37000,"stock":6,"cover":"/covers/24.jpg"},
   {"id":25,"title":"Кокоро","author":"Нацүмэ Сосэки","year":1914,"category":"Япон уран зохиол","price":30000,"stock":0,"cover":"/covers/25.jpg"},
-  {"id":26,"title":"Норвегийн ой","author":"Харуки Мураками","year":1987,"category":"Япон уран зохиол","price":38000,"stock":13,"cover":"/covers/26.jpg"}
+  {"id":26,"title":"Норвегийн ой","author":"Харуки Мураками","year":1987,"category":"Япон уран зохиол","price":38000,"stock":13,"cover":"/covers/26.jpg"},
+  {"id":27,"title":"Буу, нян, ган","author":"Жаред Даймонд","year":1997,"category":"Түүх","price":49000,"stock":6,"cover":"/covers/27.jpg"},
+  {"id":28,"title":"Эрдэнэсийн арал","author":"Роберт Луис Стивенсон","year":1883,"category":"Хүүхдийн","price":26000,"stock":9,"cover":"/covers/28.jpg"},
+  {"id":29,"title":"Пиноккио","author":"Карло Коллоди","year":1883,"category":"Хүүхдийн","price":22000,"stock":11,"cover":"/covers/29.jpg"},
+  {"id":30,"title":"Алисын гайхамшигт адал явдал","author":"Льюис Кэрролл","year":1865,"category":"Хүүхдийн","price":27000,"stock":3,"cover":"/covers/30.jpg"},
+  {"id":31,"title":"Анна Каренина","author":"Лев Толстой","year":1878,"category":"Гадаад уран зохиол","price":47000,"stock":5,"cover":"/covers/31.jpg"},
+  {"id":32,"title":"Мөнгөн замын шөнийн галт тэрэг","author":"Миязава Кэнжи","year":1934,"category":"Япон уран зохиол","price":24000,"stock":8,"cover":"/covers/32.jpg"},
+  {"id":33,"title":"Хүн байхаа больсон нь","author":"Дазай Осамү","year":1948,"category":"Япон уран зохиол","price":28000,"stock":10,"cover":"/covers/33.jpg"},
+  {"id":34,"title":"Цаст орон","author":"Кавабата Ясүнари","year":1937,"category":"Япон уран зохиол","price":29000,"stock":4,"cover":"/covers/34.jpg"},
+  {"id":35,"title":"Алтан товч","author":"Лувсанданзан","year":1655,"category":"Түүх","price":54000,"stock":2,"cover":"/covers/35.jpg"},
+  {"id":36,"title":"Миний нутаг","author":"Д.Нацагдорж","year":1933,"category":"Монгол уран зохиол","price":16000,"stock":15,"cover":"/covers/36.jpg"}
 ]

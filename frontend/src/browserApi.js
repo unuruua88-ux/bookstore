@@ -4,10 +4,20 @@ import sampleBooks from './sampleBooks.json';
 // serverApi.js-тэй ижил үйлдлүүд, гэхдээ бүртгэлийг энэ хөтчийн localStorage-д хадгална.
 const KEY = 'bookstore';
 
+// Зочны сүүлд үзсэнээс хойш нэмэгдсэн жишээ номуудыг түүний бүртгэлд оруулна.
+// Устгасан хуучин жишээ ном нь буцаж ирэхгүй.
+function addNewSamples(data) {
+  // Хуучин хувилбар тоог хадгалдаггүй байсан: анхных нь 16, дараагийнх нь 26 жишээтэй.
+  const seen = data.samples ?? (data.books.some((book) => /^\/covers\/(1[7-9]|2[0-6])\.jpg$/.test(book.cover)) ? 26 : 16);
+  sampleBooks.slice(seen).forEach((book) => data.books.push({ ...book, id: data.nextId++ }));
+  data.samples = sampleBooks.length;
+  return data;
+}
+
 function read() {
   // Үргэлж шинэ хуулбар буцаана. Эс бөгөөс жишээ номын жагсаалт өөрөө өөрчлөгдөнө.
-  const initial = { books: sampleBooks, sales: [], nextId: sampleBooks.length + 1 };
-  return JSON.parse(localStorage.getItem(KEY) || JSON.stringify(initial));
+  const initial = { books: sampleBooks, sales: [], nextId: sampleBooks.length + 1, samples: sampleBooks.length };
+  return addNewSamples(JSON.parse(localStorage.getItem(KEY) || JSON.stringify(initial)));
 }
 
 function write(data) {

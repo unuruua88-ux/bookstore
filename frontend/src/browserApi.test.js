@@ -31,3 +31,15 @@ test('зарахад үлдэгдэл хасагдаж, буцаахад сэр�
   expect(await stock()).toBe(1);
   expect((await api.getSales()).recent).toEqual([]);
 });
+
+test('хуучин зочинд зөвхөн шинэ жишээ ном нэмэгдэж, өөрийнх нь өөрчлөлт хэвээр үлдэнэ', async () => {
+  const own = { ...values, id: 17, title: 'Миний ном', cover: null };
+  // Эхний жишээ номоо устгаад, 17 дугаартай ном нэмсэн хуучин бүртгэл
+  localStorage.setItem('bookstore', JSON.stringify({ books: [...sampleBooks.slice(1, 16), own], sales: [], nextId: 18 }));
+  const books = await api.getBooks();
+  expect(books).toHaveLength(sampleBooks.length);
+  expect(new Set(books.map((book) => book.id)).size).toBe(books.length);
+  expect(books.some((book) => book.title === sampleBooks[0].title)).toBe(false);
+  await api.deleteBook(books[books.length - 1].id);
+  expect(await api.getBooks()).toHaveLength(sampleBooks.length - 1);
+});

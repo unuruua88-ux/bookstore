@@ -9,7 +9,7 @@
   --sun: #f4c152;
   --danger: #a8321f;
   --warning: #8a5300;
-  --title-font: 'Literata Variable', Georgia, serif;
+  --title-font: 'Literata Variable', Georgia, 'Yu Mincho', 'Hiragino Mincho ProN', serif;
 }
 
 * { box-sizing: border-box; }
@@ -44,6 +44,11 @@ input, select { width: 100%; padding: 10px 12px; }
 /* Толгой хэсэг */
 .hero { padding: 36px 0 32px; background: var(--deep); color: #fff; }
 .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.hero-top > :first-child { margin-right: auto; }
+.languages { display: flex; padding: 3px; border: 1px solid #6d90c0; border-radius: 10px; background: var(--deep); }
+.languages button { padding: 6px 12px; border: 0; background: none; color: #dce9f8; }
+.languages button:hover:not(:disabled) { background: #28548f; }
+.languages [aria-pressed='true'], .languages [aria-pressed='true']:hover:not(:disabled) { background: #fff; color: var(--deep); font-weight: 600; }
 h1 { font-size: 2.5rem; }
 .hero p { margin: 4px 0 0; color: #c5d9f1; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 28px 0 0; }
@@ -116,7 +121,9 @@ h1 { font-size: 2.5rem; }
   .hero { padding: 24px 0; }
   h1 { font-size: 1.8rem; }
   .hero-top p { display: none; }
-  .hero-top { min-height: 48px; }
+  .hero-top { flex-wrap: wrap; min-height: 48px; }
+  .languages { order: 1; width: 100%; }
+  .languages button { flex: 1; }
   .stats { grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
   .stats dd { font-size: 1.2rem; }
   .panel { padding: 16px; }

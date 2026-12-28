@@ -14,5 +14,15 @@
   {"id":13,"title":"Шерлок Холмсын адал явдал","author":"Артур Конан Дойл","year":1892,"category":"Гадаад уран зохиол","price":36000,"stock":11,"cover":"/covers/13.jpg"},
   {"id":14,"title":"Хөх судар","author":"В.Инжаннаш","year":1871,"category":"Монгол уран зохиол","price":48000,"stock":0,"cover":"/covers/14.jpg"},
   {"id":15,"title":"Учиртай гурван толгой","author":"Д.Нацагдорж","year":1934,"category":"Монгол уран зохиол","price":18000,"stock":14,"cover":"/covers/15.jpg"},
-  {"id":16,"title":"Үүрийн туяа","author":"Б.Ринчен","year":1951,"category":"Монгол уран зохиол","price":40000,"stock":6,"cover":"/covers/16.jpg"}
+  {"id":16,"title":"Үүрийн туяа","author":"Б.Ринчен","year":1951,"category":"Монгол уран зохиол","price":40000,"stock":6,"cover":"/covers/16.jpg"},
+  {"id":17,"title":"Моби Дик","author":"Херман Мелвилл","year":1851,"category":"Гадаад уран зохиол","price":34000,"stock":5,"cover":"/covers/17.jpg"},
+  {"id":18,"title":"Дракула","author":"Брэм Стокер","year":1897,"category":"Гадаад уран зохиол","price":29000,"stock":8,"cover":"/covers/18.jpg"},
+  {"id":19,"title":"Дон Кихот","author":"Мигель де Сервантес","year":1605,"category":"Гадаад уран зохиол","price":46000,"stock":4,"cover":"/covers/19.jpg"},
+  {"id":20,"title":"Франкенштейн","author":"Мэри Шелли","year":1818,"category":"Гадаад уран зохиол","price":26000,"stock":9,"cover":"/covers/20.jpg"},
+  {"id":21,"title":"Монте-Кристо гүн","author":"Александр Дюма","year":1844,"category":"Гадаад уран зохиол","price":52000,"stock":2,"cover":"/covers/21.jpg"},
+  {"id":22,"title":"Бардам зан ба өрөөсгөл үзэл","author":"Жейн Остин","year":1813,"category":"Гадаад уран зохиол","price":31000,"stock":12,"cover":"/covers/22.jpg"},
+  {"id":23,"title":"Рашёмон","author":"Акүтагава Рюүносүкэ","year":1915,"category":"Япон уран зохиол","price":21000,"stock":7,"cover":"/covers/23.jpg"},
+  {"id":24,"title":"Би бол муур","author":"Нацүмэ Сосэки","year":1905,"category":"Япон уран зохиол","price":37000,"stock":6,"cover":"/covers/24.jpg"},
+  {"id":25,"title":"Кокоро","author":"Нацүмэ Сосэки","year":1914,"category":"Япон уран зохиол","price":30000,"stock":0,"cover":"/covers/25.jpg"},
+  {"id":26,"title":"Норвегийн ой","author":"Харуки Мураками","year":1987,"category":"Япон уран зохиол","price":38000,"stock":13,"cover":"/covers/26.jpg"}
 ]

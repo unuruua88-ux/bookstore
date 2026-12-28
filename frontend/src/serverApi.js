@@ -1,5 +1,9 @@
+import AppError from './AppError';
+
 // `npm start` үед сервер тусдаа 5000 порт дээр, бусад үед энэ хуудастай нэг хаяг дээр байна.
 const BASE = process.env.NODE_ENV === 'development' ? 'http://localhost:5000/api' : '/api';
+
+const ERROR_CODES = { 400: 'invalid', 404: 'notFound', 409: 'soldOut', 413: 'tooLarge' };
 
 async function request(method, path, body) {
   let response;
@@ -10,11 +14,11 @@ async function request(method, path, body) {
       body: body && JSON.stringify(body),
     });
   } catch {
-    throw new Error('Сервертэй холбогдож чадсангүй. start-bookstore.bat файлыг ажиллуулсан эсэхээ шалгана уу.');
+    throw new AppError('offline');
   }
   if (response.status === 204) return null;
   const data = await response.json().catch(() => null);
-  if (!response.ok || !data) throw new Error(data?.error || 'Серверээс буруу хариу ирлээ.');
+  if (!response.ok || !data) throw new AppError(ERROR_CODES[response.status] || 'unknown');
   return data;
 }
 

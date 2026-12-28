@@ -1,3 +1,5 @@
+import AppError from './AppError';
+
 const MAX_WIDTH = 480;
 const MAX_HEIGHT = 720;
 
@@ -7,7 +9,7 @@ export async function resizeImage(file) {
   try {
     bitmap = await createImageBitmap(file);
   } catch {
-    throw new Error('Энэ файлыг зураг болгон нээж чадсангүй. JPG эсвэл PNG зураг сонгоно уу.');
+    throw new AppError('badImage');
   }
   const scale = Math.min(1, MAX_WIDTH / bitmap.width, MAX_HEIGHT / bitmap.height);
   const canvas = document.createElement('canvas');

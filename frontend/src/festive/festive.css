@@ -43,6 +43,7 @@
 @keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
 
 @media (max-width: 760px) {
+  .snow .crystal:nth-child(n + 45) { display: none; }
   .hero { padding-bottom: 128px; }
   .santa { top: auto; bottom: 36px; width: 220px; animation-duration: 14s; }
 }

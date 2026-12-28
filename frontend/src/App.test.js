@@ -11,6 +11,7 @@ const books = [
 ];
 
 beforeEach(() => {
+  localStorage.clear();
   window.scrollTo = jest.fn();
   api.getBooks.mockResolvedValue(books);
   api.getSales.mockResolvedValue({ today: { revenue: 0, quantity: 0 }, recent: [] });
@@ -44,9 +45,9 @@ test('шинэ номын тоон утгыг тоо болгож илгээнэ
 });
 
 test('сервер унтраалттай бол хоосон жагсаалт биш, алдаа харуулна', async () => {
-  api.getBooks.mockRejectedValue(new Error('Сервертэй холбогдож чадсангүй.'));
+  api.getBooks.mockRejectedValue(Object.assign(new Error(), { code: 'offline' }));
   render(<App />);
-  expect(await screen.findByText('Сервертэй холбогдож чадсангүй.')).toBeInTheDocument();
+  expect(await screen.findByText(/^Сервертэй холбогдож чадсангүй/)).toBeInTheDocument();
   expect(screen.getByText('Дахин оролдох')).toBeInTheDocument();
 });
 
@@ -56,4 +57,19 @@ test('номуудыг ангиллаар бүлэглэж, ангилалгүй
   await screen.findByText('Тунгалаг Тамир');
   const headings = screen.getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent);
   expect(headings).toEqual(['Роман 1 ном', 'Уран зөгнөл 1 ном', 'Ангилалгүй 1 ном']);
+});
+
+test('хэл солиход хуудас, номын нэр орчуулагдаж, сонголт хадгалагдана', async () => {
+  const { unmount } = render(<App />);
+  await screen.findByText('Гарри Поттер');
+  userEvent.click(screen.getByText('日本語'));
+  expect(screen.getByText('清きタミル川')).toBeInTheDocument();
+  expect(screen.getByText('本を追加')).toBeInTheDocument();
+  expect(document.documentElement.lang).toBe('ja');
+  userEvent.click(screen.getByText('English'));
+  expect(screen.getByText('The Clear Tamir River')).toBeInTheDocument();
+  expect(screen.getByText('Гарри Поттер')).toBeInTheDocument(); // орчуулгагүй нэр хэвээрээ
+  unmount();
+  render(<App />);
+  expect(await screen.findByText('Add book')).toBeInTheDocument();
 });
